@@ -7,4 +7,53 @@
   .process-phase-banner {
     display: block;
   }
+
+  .workspace {
+    grid-template-columns: minmax(12rem, 16rem) minmax(14rem, 18rem) minmax(0, 1fr);
+    height: 100dvh;
+  }
+
+  .workspace-pane {
+    height: 100dvh;
+    min-height: 0;
+    overflow-y: auto;
+  }
+
+  /* Three panels side by side: no top bar and no collapsing, even if the menu was left open on a small screen. */
+  .workspace-topbar {
+    display: none;
+  }
+
+  .workspace-about,
+  .workspace.is-menu-open .workspace-about {
+    display: flex;
+  }
+
+  .workspace-menu,
+  .workspace.is-menu-open .workspace-menu {
+    display: block;
+  }
+
+  .workspace-stage,
+  .workspace.is-menu-open .workspace-stage {
+    display: flex;
+    height: 100dvh;
+    overflow: hidden;
+  }
+
+  /* The presentation and the resume take the place of the works menu. */
+  .workspace:has(.workspace-stage-content.is-window) .workspace-menu {
+    display: none;
+  }
+
+  .workspace:has(.workspace-stage-content.is-window) .workspace-stage {
+    z-index: 10;
+    grid-row: 1;
+    grid-column: 2 / -1;
+    overflow: hidden;
+  }
+
+  .workspace:has(.workspace-stage-content.is-window) .workspace-stage-frame {
+    background: var(--bs-tertiary-bg);
+  }
 }

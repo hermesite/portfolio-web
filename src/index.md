@@ -5,7 +5,7 @@ title: "Hermes Carretero - Personal site"
 <div class="workspace">
 
 <div class="workspace-topbar bg-inverse fg-white">
-  <a class="workspace-topbar-title" href="./">Hermes Carretero</a>
+  <a class="workspace-topbar-title fs-lg" href="./">Hermes Carretero | <span class="fw-normal">Personal portfolio</span></a>
   <button id="workspace-toggle" class="workspace-toggle" type="button" aria-expanded="false" aria-label="Open menu"><span aria-hidden="true"></span></button>
 </div>
 
@@ -15,7 +15,7 @@ import {workspaceToggle} from "./components/workspace.js";
 workspaceToggle();
 ```
 
-<section class="workspace-pane workspace-about bg-secondary">
+<section class="workspace-pane workspace-about bg-2">
 
 <!-- <span class="d-block text-uppercase p-6 mb-0 bg-secondary fg-white">hermesite.net</span> -->
 
@@ -25,18 +25,27 @@ workspaceToggle();
   </figure>
 </div>
 
-
-<header class="p-6 d-none md:d-block bg-4">
+<header class="p-6 d-none md:d-block bg-1">
 
 ## Hermes Carretero
 
 <small class="d-block text-uppercase">Personal portfolio</small>
 
-*I specialise in building data-based products from definition to delivery.*
+*UX & UI software developer specialised in data visualisation and interaction techniques*
+
+<div class="">
+
+```js
+import {stack} from "/components/stack.js";
+display(stack({
+  social: ["linkedin", "github"],
+}));
+```
+</div>
 
 </header>
 
-<div class="bg-white">
+<div class="">
 
 ```js
 import {workspaceHome} from "./components/workspace.js";
@@ -46,20 +55,9 @@ display(workspaceHome());
 
 </div>
 
-<div class="p-4 d-none md:d-block mt-auto">
-
-```js
-import {stack} from "/components/stack.js";
-display(stack({
-  social: ["linkedin", "github"],
-}));
-```
-
-</div>
-
 </section>
 
-<nav class="workspace-pane workspace-menu" aria-label="Works">
+<nav class="workspace-pane workspace-menu bg-2" aria-label="Works">
 
 
 ```js

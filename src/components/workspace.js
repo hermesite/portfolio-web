@@ -80,7 +80,7 @@ const item = (page) => html`<a class="list-group-item list-group-item-action d-f
 export function workspaceHome() {
   return track(html`<div class="workspace-home workspace-menu-list">
     <section>
-      <div class="list-group list-group-flush">${[HOME, RESUME, WORKS].map(item)}</div>
+      <div class="list-group list-group-flush theme-secondary fw-semibold text-uppercase">${[HOME, RESUME, WORKS].map(item)}</div>
     </section>
   </div>`);
 }
@@ -94,7 +94,7 @@ export function workspaceMenu(pages) {
   return track(html`<div class="workspace-menu-list">${pages.map(
     ({ name, pages }) => html`<section>
       ${name ? html`<h2 class="h6 fw-normal text-uppercase px-5 pt-5 mb-3">${name}</h2>` : null}
-      <div class="list-group list-group-flush border-0">${pages.map(item)}</div>
+      <div class="list-group list-group-flush theme-secondary">${pages.map(item)}</div>
     </section>`
   )}</div>`);
 }

@@ -1,4 +1,4 @@
-/* Three-panel workspace (about | menu | stage). Stacked on small screens, columns from lg up (see breakpoints/lg.css). */
+/* Three-panel workspace (about | menu | stage). Stacked on small screens, columns from md up (see breakpoints/md.css). */
 .workspace {
   display: grid;
   grid-template-columns: minmax(0, 1fr);

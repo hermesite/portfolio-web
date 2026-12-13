@@ -5,11 +5,9 @@ published: "2013-05-01T17:37:58"
 year: 2013
 ---
 
-<header class="p-6 bg-primary fg-white">
+<header class="p-6 bg-1">
 
 2013 - 2026 | Personal project
-
-<hr/>
 
 # Pangea Low Cost
 ### Maps that place destinations by flight price instead of by distance
@@ -21,7 +19,6 @@ import {stack} from "../components/stack.js";
 display(stack({
   disciplines: ["dataviz", "frontend", "design"],
 }));
-
 ```
 
 </div>
