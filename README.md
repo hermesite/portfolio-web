@@ -24,13 +24,14 @@ This project follows the typical Framework layout, with a few project-specific f
 .
 ├─ src
 │  ├─ components
-│  │  ├─ pages.js              # pages and sections shared by the home page and workspace menu
+│  │  ├─ pages.js              # pages and sections shared by the home page and workspace menu; the personal projects with a `cover` feed the home page gallery
 │  │  ├─ related.js            # related projects at the end of each work (by shared disciplines and tools)
 │  │  └─ timeline.js           # an importable module
 │  ├─ data
 │  │  ├─ launches.csv.js       # a data loader
 │  │  └─ events.json           # a static data file
 │  ├─ design-system            # living examples of the styles (overview, tokens, components)
+│  ├─ files                    # downloads; hermes-carretero-resume.pdf is generated with `npm run resume:pdf` (needs Google Chrome) from scripts/resume-pdf/resume.html
 │  ├─ styles                   # embedded Bootstrap 6 based styles (see below)
 │  ├─ works, ...               # portfolio content pages
 │  ├─ shell.js                 # page shell script loaded from the config `head`

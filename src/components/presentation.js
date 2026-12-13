@@ -1,6 +1,26 @@
 import { html } from "npm:htl";
 import { stack, ink } from "./stack.js";
 
+/**
+ * The presentation runs inside the workspace stage iframe, where a media query measures the
+ * frame and not the screen. The workspace about pane already shows the profile image from the
+ * md breakpoint of the parent window, so the image is only kept here while that pane hides it.
+ * @param {HTMLElement | null} image
+ */
+export function hideProfileWhenInAboutPane(image) {
+  if (!image) return;
+  let wide;
+  try {
+    wide = window.parent !== window ? window.parent.matchMedia("(min-width: 768px)") : null;
+  } catch {
+    wide = null;
+  }
+  if (!wide) return;
+  const update = () => { image.hidden = wide.matches; };
+  update();
+  wide.addEventListener("change", update);
+}
+
 
 /**
  * One card section per phase of the process, laid out in two columns: the
@@ -27,12 +47,12 @@ export function processCards(phases) {
       <header class="process-card-header" type="button" data-bs-toggle="collapse" data-bs-target="#${uniqueId}" aria-expanded="false" aria-controls="${uniqueId}" title="Toggle details">
         <div class="process-card-header-content">
           <h3>${title}</h3>
-          </div>
-          <svg class="process-card-toggle-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        </div>
+        <svg class="process-card-toggle-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
           <polyline points="6 9 12 15 18 9"></polyline>
-          </svg>
-          </header>
-        <div class="process-card-body bg-muted-secondary bg-20 collapse" id="${uniqueId}">
+        </svg>
+        </header>
+        <div class="process-card-body bg-transparent collapse" id="${uniqueId}">
           <p class="fs-lg"><em>${summary}</em></p>
           <h4>${cardTitle ?? "Key Activities"}</h4>
           <p class=""><em>${cardDescription ?? ""}</em></p>

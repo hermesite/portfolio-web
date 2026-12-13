@@ -4,76 +4,62 @@ toc: true
 ---
 
 ```js
-import {processCards} from "../components/presentation.js";
+import {processCards, hideProfileWhenInAboutPane} from "../components/presentation.js";
+
+hideProfileWhenInAboutPane(document.getElementById("presentation-profile"));
 ```
 
 <header class="">
 
 <div class="card rounded-0 border-0">
-<img class="w-100 d-block md:d-none" src="../images/profile.jpeg" alt="Hermes Carretero" loading="lazy" />
-<div class="card-body">
+<img id="presentation-profile" class="w-100 mx-auto" style="max-width: 280px" src="../images/profile.jpeg" alt="Hermes Carretero" loading="lazy" />
+<div class="card-body bg-secondary fg-white">
 
 ## About me
-#### *I specialise in building data-based products from definition to delivery.*
-I have over 20 years experience in designing, developing and delivering high-quality products. Since 2010, I have specialised in data visualisation, extensive data usage and data platforms with complex UIs and intuitive interaction techniques. 
+#### I specialise in building data-based products from definition to delivery.
+
+```js
+import {stack} from "../components/stack.js";
+display(stack({
+  disciplines: ["dataviz", "frontend", "design", "gis", "aidev", "ux", "ui"],
+}));
+```
+
+*I have over 20 years of experience designing, developing and delivering high-quality digital products. Since 2010 I have specialised in data visualisation, intensive data usage and data platforms with complex UIs and intuitive interaction techniques, working across UX, UI design and front-end development.*
+
+</div>
+
 
 </div>
 
 <div class="alert theme-primary rounded-0 border-0">
 
-I am currently involved in creating a data products studio: [Dataglow Studio](https://dataglow.studio)
+### Dataglow Studio
+
+I am currently creating a data products studio: [Dataglow Studio](https://dataglow.studio)
 
 </div>
-
-</div>
-
-<div class="d-none sm:d-block">
-  <figure class="m-0">
-  </figure>
-</div>
-
-
 
 </header>
 
-<div class="alert rounded-0 border-0">
+<div class="p-6">
 
-<div class="p-4">
+## Personal projects
+This is a selection of side projects and experiments that I created in order to learn new technologies or to put processes that I had learnt into practice. They also serve to satisfy my curiosity.
 
-## Academic 
+```js
+import {gallery} from "../components/gallery.js";
+import {pages} from "../components/pages.js";
 
-I'm a journalism and communication licenciate at UPV with postgrado in Data Visualisation by UPF
+const personal = pages.find((group) => group.name === "Personal projects").pages.filter((work) => work.cover);
+display(html`<div class="p-6">${gallery(personal.map((work) => ({src: work.cover, caption: work.name, showCaption: true, href: work.path})))}</div>`);
+```
 
-### Certifications
-
-UPV
-
-UPF
-
-### Publications and others
-During my time at [SIRIS Academic](https://sirisacademic.com), I was involved in creating data visualisations and interactive applications to support scientific research:
-- [The global map of science according to EU funding](https://www.leidenmadtrics.nl/articles/the-global-map-of-science-according-to-eu-funding)
-- [Towards building a monitoring platform for a challenge-oriented smart specialisation with RIS3-MCAT](https://arxiv.org/pdf/2401.10900)
-
-</div>
-
-
-</div>
-
-<div class="alert theme-primary rounded-0 border-0">
-
-<div class="p-4">
-
-## Professional experience
-
-Escribir algo sobre las empresas para las que he trabajado y añadir el link a la descarga de l curriculum
-
-</div>
 </div>
 
 <div class="p-6">
 
-### Process
+## Process
 *Over time, while working on different projects with different people and within different corporate cultures, I discovered that the one constant is the process you follow when facing different projects or project stages.*
 
 </div>
