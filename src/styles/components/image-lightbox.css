@@ -98,6 +98,43 @@
     outline-offset: 3px;
 }
 
+.image-lightbox-arrow {
+    position: fixed;
+    top: 50%;
+    z-index: 1;
+    display: none;
+    place-items: center;
+    width: 3rem;
+    height: 3rem;
+    padding: 0;
+    color: var(--bs-white);
+    background: rgba(0, 0, 0, 0.4);
+    border: 1px solid rgba(255, 255, 255, 0.65);
+    border-radius: 50%;
+    font: inherit;
+    font-size: 2rem;
+    line-height: 1;
+    cursor: pointer;
+    transform: translateY(-50%);
+}
+
+.image-lightbox.has-gallery-navigation .image-lightbox-arrow {
+    display: grid;
+}
+
+.image-lightbox-previous {
+    left: 1rem;
+}
+
+.image-lightbox-next {
+    right: 1rem;
+}
+
+.image-lightbox-arrow:focus-visible {
+    outline: 3px solid var(--bs-white);
+    outline-offset: 3px;
+}
+
 body:has(.image-lightbox[open]) {
     overflow: hidden;
 }
