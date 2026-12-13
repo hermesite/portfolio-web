@@ -163,3 +163,9 @@ client: [One Big Robot](https://www.onebigrobot.com/)
 
 </div>
 </div>
+
+```js
+import {related} from "../components/related.js";
+
+display(related());
+```

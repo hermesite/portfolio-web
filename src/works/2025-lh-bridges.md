@@ -64,3 +64,8 @@ display(gallery([
 
 </div>
 
+```js
+import {related} from "../components/related.js";
+
+display(related());
+```

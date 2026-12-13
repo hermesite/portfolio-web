@@ -63,3 +63,9 @@ display(gallery([
 - [Óscar Marín Miró](https://www.linkedin.com/in/oscarmarinmiro/) - Definition, data harvest and d3 visualizations
 
 </div>
+
+```js
+import {related} from "../components/related.js";
+
+display(related());
+```

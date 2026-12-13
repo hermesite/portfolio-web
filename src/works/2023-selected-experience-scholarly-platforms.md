@@ -68,4 +68,8 @@ An interactive tool for exploring, discovering and comparing the various initiat
 
 </div>
 
+```js
+import {related} from "../components/related.js";
 
+display(related());
+```

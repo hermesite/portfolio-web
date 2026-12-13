@@ -5,9 +5,12 @@ published: "2013-05-01T17:37:58"
 year: 2013
 ---
 
-<header class="p-6 bg-secondary fg-white">
+<header class="p-6 bg-primary fg-white">
 
-2013 - 2026
+2013 - 2026 | Personal project
+
+<hr/>
+
 # Pangea Low Cost
 ### Maps that place destinations by flight price instead of by distance
 
@@ -25,7 +28,7 @@ display(stack({
 
 </header>
 
-<div class="p-6 alert theme-secondary rounded-0 border-0">
+<div class="p-6 alert theme-primary rounded-0 border-0">
 
 *On a normal map, a city 2,000 km away always looks farther than a city 500 km away. Pangea redraws the map around your departure airport: a cheap flight pulls its destination closer, and an expensive flight pushes it away.*
 
@@ -65,3 +68,9 @@ display(stack({
 ```
 
 </div>
+
+```js
+import {related} from "../components/related.js";
+
+display(related());
+```

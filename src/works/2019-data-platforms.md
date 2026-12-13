@@ -116,3 +116,9 @@ display(stack({
 | AI-driven workflows  | MCP-based component generation and documentation                                  |
 
 </div>
+
+```js
+import {related} from "../components/related.js";
+
+display(related());
+```
