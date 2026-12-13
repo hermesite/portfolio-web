@@ -1,18 +1,38 @@
 ---
 title: "Presentation"
+toc: true
 ---
 
 ```js
 import {processCards} from "../components/presentation.js";
 ```
 
-<header class="p-6">
+<header class="">
 
-# About me
+<div class="card rounded-0 border-0">
+<img class="w-100 d-block md:d-none" src="../images/profile.jpeg" alt="Hermes Carretero" loading="lazy" />
+<div class="card-body">
 
-I have over 20 years experience in designing, developing and delivering high-quality products. Since 2010, I have specialised in data visualisation, extensive data usage and data platforms with complex UIs and intuitive interaction techniques.
+## About me
+#### *I specialise in building data-based products from definition to delivery.*
+I have over 20 years experience in designing, developing and delivering high-quality products. Since 2010, I have specialised in data visualisation, extensive data usage and data platforms with complex UIs and intuitive interaction techniques. 
+
+</div>
+
+<div class="alert theme-primary rounded-0 border-0">
 
 I am currently involved in creating a data products studio: [Dataglow Studio](https://dataglow.studio)
+
+</div>
+
+</div>
+
+<div class="d-none sm:d-block">
+  <figure class="m-0">
+  </figure>
+</div>
+
+
 
 </header>
 
@@ -23,6 +43,12 @@ I am currently involved in creating a data products studio: [Dataglow Studio](ht
 ## Academic 
 
 I'm a journalism and communication licenciate at UPV with postgrado in Data Visualisation by UPF
+
+### Certifications
+
+UPV
+
+UPF
 
 ### Publications and others
 During my time at [SIRIS Academic](https://sirisacademic.com), I was involved in creating data visualisations and interactive applications to support scientific research:
