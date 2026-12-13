@@ -6,15 +6,13 @@ title: "Presentation"
 import {processCards} from "../components/presentation.js";
 ```
 
-<header class="p-6 bg-inverse fg-white">
+<header class="p-6">
 
 # About me
 
-I have more than 20 years of experience in designing, developing, and delivering high quality products from 2010 on I'm focused in data visualization extensive data usage data platforms with complex UI and intuitive interaction techniques.
+I have over 20 years experience in designing, developing and delivering high-quality products. Since 2010, I have specialised in data visualisation, extensive data usage and data platforms with complex UIs and intuitive interaction techniques.
 
-I'm currently involved in the creation of a data products studio creation named [Dataglow Studio](https://dataglow.studio)
-
-
+I am currently involved in creating a data products studio: [Dataglow Studio](https://dataglow.studio)
 
 </header>
 

@@ -16,6 +16,20 @@
 }
 
 
+.workspace-home {
+  margin-top: 2rem;
+}
+
+.workspace-home-link {
+  color: inherit;
+  text-decoration: none;
+}
+
+.workspace-home-link:hover,
+.workspace-home-link.active {
+  text-decoration: underline;
+}
+
 .workspace-about-footer p {
   margin: 0;
   opacity: 0.75;
@@ -42,10 +56,15 @@
 /* The arrow only shows on the active item. */
 .workspace-menu-arrow {
   display: none;
-  line-height: 0;
+  width: 0.65em;
+  height: 0.65em;
+  border-block-start: 0.12em solid currentColor;
+  border-inline-end: 0.12em solid currentColor;
+  transform: rotate(45deg);
 }
 
-.workspace-menu .active .workspace-menu-arrow {
+.workspace-menu .active .workspace-menu-arrow,
+.workspace-home .active .workspace-menu-arrow {
   display: inline-flex;
 }
 
@@ -71,8 +90,17 @@
 }
 
 .workspace-stage-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
   flex: none;
   border-block-end: var(--bs-border-width) solid var(--bs-border-color);
+}
+
+.workspace-stage-close {
+  flex: none;
+  color: inherit;
 }
 
 .workspace-stage-frame {

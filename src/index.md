@@ -6,14 +6,24 @@ title: "Hermes Carretero - Personal site"
 
 <section class="workspace-pane workspace-about bg-inverse fg-white">
 
-<header class="md:text-end">
+<header class="">
 
 # Hermes Carretero
 
 
-Hello, I am a **designer & developer** specialising in data visualisation, with extensive experience in producing complex interfaces and data-based products.
-
+I specialise in building data-based products from definition to delivery. 
 </header>
+
+
+```js
+import {workspaceHome} from "./components/workspace.js";
+
+display(workspaceHome());
+```
+
+
+<div class="d-block p-6 w-100"></div>
+
 
 ```js
 import {stack} from "/components/stack.js";
@@ -23,6 +33,7 @@ display(stack({
 ```
 
 
+
 ```js
 const {html: footerHtml} = await FileAttachment("data/footer.json").json();
 display(Object.assign(document.createElement("footer"), {className: "workspace-about-footer mt-4 small", innerHTML: footerHtml}));
@@ -30,7 +41,7 @@ display(Object.assign(document.createElement("footer"), {className: "workspace-a
 
 </section>
 
-<nav class="workspace-pane workspace-menu theme-primary bg-black bg-opacity-80" aria-label="Works">
+<nav class="workspace-pane workspace-menu theme-secondary bg-3" aria-label="Works">
 
 
 ```js
