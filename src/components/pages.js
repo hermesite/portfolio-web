@@ -5,6 +5,7 @@ export const pages = [
     pages: [
       {name: "Pangea Low Cost", path: "/works/2013-pangea", lead: "Some lead text"},
       {name: "David Bowie", path: "/works/2017-bowie-covers", lead: "Artists covering the iconic musician"},
+      {name: "Puentes de l'Hospitalet del Llobregat", path: "/works/2025-lh-bridges", lead: "Urban hikes exploring the city's bridges"},
     ]
   },
   {
