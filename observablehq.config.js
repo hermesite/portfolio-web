@@ -19,7 +19,7 @@ const config = {
 
 
   // Content to add to the head of the page, e.g. for a favicon:
-  head: '<link rel="icon" href="observable.png" type="image/png" sizes="32x32"><script>if (self !== top) document.documentElement.classList.add("embedded");</script><script type="module" src="/shell.js"></script>',
+  head: '<link rel="icon" href="observable.png" type="image/png" sizes="32x32"><script>if (self !== top) document.documentElement.classList.add("embedded"); else { const m = location.pathname.replace(/(\\.html|\\/)$/, "").match(/^(.*\\/)((?:works|sections)\\/[^/]+)$/); if (m) location.replace(m[1] + "?open=/" + m[2]); }</script><script type="module" src="/shell.js"></script>',
 
   // The path to the source root.
   root: "src",

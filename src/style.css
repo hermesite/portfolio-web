@@ -23,12 +23,7 @@
 }
 
 .workspace-about {
-  min-height: 50vh;
-}
-
-/* Pushes the footer of the home first panel to its bottom (unlayered so it wins over the rule above). */
-.workspace-about > .observablehq--block:has(.workspace-about-footer) {
-  margin-top: auto;
+  /* min-height: 50vh; */
 }
 
 /* Page shell: Observable's markup (#observablehq-*) laid out as a centered grid. */
@@ -81,13 +76,16 @@
 }
 
 /* Pages loaded in the workspace stage iframe (class set by an inline script in the config head). */
-.embedded :is(#observablehq-header, #observablehq-footer, #observablehq-toc) {
+.embedded :is(#observablehq-header, #observablehq-toc) {
   display: none;
 }
 
+/* The footer stays at the end of the page, even when the content is short. */
 .embedded #observablehq-center,
 .embedded #observablehq-center:has(#observablehq-toc) {
   grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: 1fr auto;
+  min-height: 100dvh;
   max-width: none;
   padding-inline: 0;
 }
@@ -95,6 +93,12 @@
 .embedded #observablehq-main {
   grid-row: 1;
   padding: 0;
+}
+
+.embedded #observablehq-footer {
+  grid-row: 2;
+  margin-top: 0;
+  padding: 1rem;
 }
 
 /* Table of contents (frontmatter `toc: true`), highlighted by Bootstrap's ScrollSpy in shell.js. */
@@ -181,4 +185,12 @@ a[href].observablehq-header-anchor {
    -webkit-mask: var(--project-link-icon) center / contain no-repeat;
    mask: var(--project-link-icon) center / contain no-repeat;
    --project-link-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='black' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 2h5v5M14 2 7.5 8.5M12 9v4a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h4'/%3E%3C/svg%3E");
+}
+
+footer p {
+  margin-bottom: 0px;
+}
+
+.workspace-pane >p {
+  margin-bottom: 0px;
 }

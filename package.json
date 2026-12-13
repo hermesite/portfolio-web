@@ -4,9 +4,8 @@
   "scripts": {
     "clean": "rimraf src/.observablehq/cache",
     "icons": "node -e \"const f='src/data/icons.json.js',t=new Date();require('fs').utimesSync(f,t,t)\"",
-    "footer": "node -e \"const f='src/data/footer.json.js',t=new Date();require('fs').utimesSync(f,t,t)\"",
-    "predev": "npm run icons && npm run footer",
-    "prebuild": "npm run icons && npm run footer",
+    "predev": "npm run icons",
+    "prebuild": "npm run icons",
     "build": "observable build",
     "dev": "observable preview",
     "deploy": "observable deploy",

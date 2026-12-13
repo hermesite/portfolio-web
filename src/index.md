@@ -4,16 +4,39 @@ title: "Hermes Carretero - Personal site"
 
 <div class="workspace">
 
-<section class="workspace-pane workspace-about bg-inverse fg-white">
+<div class="workspace-topbar bg-inverse fg-white">
+  <a class="workspace-topbar-title" href="./">Hermes Carretero</a>
+  <button id="workspace-toggle" class="workspace-toggle" type="button" aria-expanded="false" aria-label="Open menu"><span aria-hidden="true"></span></button>
+</div>
 
-<header class="">
+```js
+import {workspaceToggle} from "./components/workspace.js";
 
-# Hermes Carretero
+workspaceToggle();
+```
+
+<section class="workspace-pane workspace-about bg-secondary">
+
+<!-- <span class="d-block text-uppercase p-6 mb-0 bg-secondary fg-white">hermesite.net</span> -->
+
+<div class="d-none md:d-block">
+  <figure class="m-0">
+    <img class="d-block mx-auto img-fluid" src="images/profile.jpeg" alt="Hermes Carretero" loading="lazy" />
+  </figure>
+</div>
 
 
-I specialise in building data-based products from definition to delivery. 
+<header class="p-6 d-none md:d-block bg-4">
+
+## Hermes Carretero
+
+<small class="d-block text-uppercase">Personal portfolio</small>
+
+*I specialise in building data-based products from definition to delivery.*
+
 </header>
 
+<div class="bg-white">
 
 ```js
 import {workspaceHome} from "./components/workspace.js";
@@ -21,9 +44,9 @@ import {workspaceHome} from "./components/workspace.js";
 display(workspaceHome());
 ```
 
+</div>
 
-<div class="d-block p-6 w-100"></div>
-
+<div class="p-4 d-none md:d-block mt-auto">
 
 ```js
 import {stack} from "/components/stack.js";
@@ -32,16 +55,11 @@ display(stack({
 }));
 ```
 
-
-
-```js
-const {html: footerHtml} = await FileAttachment("data/footer.json").json();
-display(Object.assign(document.createElement("footer"), {className: "workspace-about-footer mt-4 small", innerHTML: footerHtml}));
-```
+</div>
 
 </section>
 
-<nav class="workspace-pane workspace-menu theme-secondary bg-3" aria-label="Works">
+<nav class="workspace-pane workspace-menu" aria-label="Works">
 
 
 ```js
@@ -64,14 +82,3 @@ display(workspaceStage());
 </section>
 
 </div>
-
-<style>
-  header p {
-    margin-top: 2rem;  
-    font-size: 1.5rem;
-  }
-
-  header .stack-group {
-    margin-top: 1rem;
-  }
-</style>

@@ -10,39 +10,36 @@
     overflow-y: auto;
   }
 
-  .workspace-about {
-    padding: 2rem 1.5rem;
+  /* Three panels side by side: no top bar and no collapsing, even if the menu was left open on a small screen. */
+  .workspace-topbar {
+    display: none;
   }
 
-  .workspace-menu {
+  .workspace-about,
+  .workspace.is-menu-open .workspace-about {
+    display: flex;
   }
 
-  .workspace-stage {
+  .workspace-menu,
+  .workspace.is-menu-open .workspace-menu {
+    display: block;
+  }
+
+  .workspace-stage,
+  .workspace.is-menu-open .workspace-stage {
+    display: flex;
+    height: 100dvh;
     overflow: hidden;
   }
 
-  .workspace:has(.workspace-stage-content.is-presentation) .workspace-stage {
+  .workspace:has(.workspace-stage-content.is-window) .workspace-stage {
     z-index: 10;
     grid-row: 1;
     grid-column: 2 / -1;
-    height: calc(100dvh - 2rem);
-    margin: 1rem 1rem 1rem 0.75rem;
     overflow: hidden;
-    border: 0.125rem solid var(--bs-body-color);
-    border-radius: var(--bs-border-radius-lg);
-    background: var(--bs-tertiary-bg);
-    box-shadow:
-      0 0 0 0.5rem rgb(255 255 255 / 70%),
-      0 1.5rem 4rem rgb(0 0 0 / 35%);
   }
 
-  .workspace:has(.workspace-stage-content.is-presentation) .workspace-stage-bar {
-    color: var(--bs-light);
-    background: var(--bs-dark);
-    border-block-end-color: transparent;
-  }
-
-  .workspace:has(.workspace-stage-content.is-presentation) .workspace-stage-frame {
+  .workspace:has(.workspace-stage-content.is-window) .workspace-stage-frame {
     background: var(--bs-tertiary-bg);
   }
 }

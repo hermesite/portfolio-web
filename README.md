@@ -25,6 +25,7 @@ This project follows the typical Framework layout, with a few project-specific f
 ├─ src
 │  ├─ components
 │  │  ├─ pages.js              # pages and sections shared by the home page and workspace menu
+│  │  ├─ related.js            # related projects at the end of each work (by shared disciplines and tools)
 │  │  └─ timeline.js           # an importable module
 │  ├─ data
 │  │  ├─ launches.csv.js       # a data loader
@@ -74,9 +75,15 @@ The living examples are served at `/design-system/`.
 
 **`observablehq.config.js`** - This is the [app configuration](https://observablehq.com/framework/config) file, such as the pages and sections in the sidebar navigation, and the app’s title.
 
+## Workspace and URLs
+
+Every section (`/sections/presentation`, `/sections/resume`) and work (`/works/<name>`) has its own URL to share. Opening one directly loads the workspace with that page selected: the head script in `observablehq.config.js` sends a page opened on its own to `/?open=<path>`, and `src/components/workspace.js` then replaces that address with the page path. Picking a page in the workspace pushes its path to the browser history (back and forward work). Old `/#<slug>` links still open the right page.
+
+On screens below 1024px the stage fills the screen under a top bar; the about pane and the menu collapse behind its toggle and close when a page is picked. From 1024px the three panels are shown side by side.
+
 ## App version
 
-The navbar (`#main-navbar`) shows the last git tag and the build date on its right side (e.g. `v0.0.1 · 2026-10-31`). It is computed when the config loads (`dev` and `build`) in `observablehq.config.js`; without tags only the date is shown. The version links to the [changelog](../CHANGELOG.md) and is repeated in the common footer (`footer` option), together with the year and a disclaimer stating that the projects belong to their clients and that their copyright rules apply. The footer markup lives in `footer.js` and is shared by the config and by the home first panel (through the `src/data/footer.json.js` loader, refreshed on `dev` and `build`), because the page footer is hidden on the home workspace.
+The navbar (`#main-navbar`) shows the last git tag and the build date on its right side (e.g. `v0.0.1 · 2026-10-31`). It is computed when the config loads (`dev` and `build`) in `observablehq.config.js`; without tags only the date is shown. The version links to the [changelog](../CHANGELOG.md) and is repeated in the common footer (`footer` option), together with the year and a disclaimer stating that the projects belong to their clients and that their copyright rules apply. The footer markup lives in `footer.js` and is used by the config. The footer is hidden on the home workspace; it shows at the end of every page loaded in the stage (sections and works).
 
 ## Command reference
 

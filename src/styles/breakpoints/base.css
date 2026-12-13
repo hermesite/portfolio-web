@@ -1,1 +1,101 @@
 /* Mobile base (< 576px): no media query. */
+
+/* Workspace: the stage fills the screen under a top bar; the about pane and the menu collapse behind its toggle. */
+.workspace {
+  --workspace-topbar-height: 3.5rem;
+}
+
+.workspace-topbar {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  height: var(--workspace-topbar-height);
+  padding-inline: 1rem;
+}
+
+.workspace-topbar-title {
+  color: inherit;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.workspace-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  padding: 0;
+  color: inherit;
+  background: none;
+  border: 0;
+}
+
+.workspace-toggle span,
+.workspace-toggle span::before,
+.workspace-toggle span::after {
+  display: block;
+  width: 1.5rem;
+  height: 0.125rem;
+  background: currentColor;
+  transition: transform 0.2s, background-color 0.2s;
+}
+
+.workspace-toggle span {
+  position: relative;
+}
+
+.workspace-toggle span::before,
+.workspace-toggle span::after {
+  content: "";
+  position: absolute;
+  inset-inline-start: 0;
+}
+
+.workspace-toggle span::before {
+  top: -0.45rem;
+}
+
+.workspace-toggle span::after {
+  top: 0.45rem;
+}
+
+/* Open: the three lines turn into a cross. */
+.workspace-toggle[aria-expanded="true"] span {
+  background: transparent;
+}
+
+.workspace-toggle[aria-expanded="true"] span::before {
+  top: 0;
+  transform: rotate(45deg);
+}
+
+.workspace-toggle[aria-expanded="true"] span::after {
+  top: 0;
+  transform: rotate(-45deg);
+}
+
+.workspace-about,
+.workspace-menu {
+  display: none;
+}
+
+.workspace.is-menu-open .workspace-about {
+  display: flex;
+}
+
+.workspace.is-menu-open .workspace-menu {
+  display: block;
+}
+
+.workspace.is-menu-open .workspace-stage {
+  display: none;
+}
+
+.workspace-stage {
+  height: calc(100dvh - var(--workspace-topbar-height));
+}
