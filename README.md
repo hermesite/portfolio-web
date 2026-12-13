@@ -79,7 +79,7 @@ The living examples are served at `/design-system/`.
 
 Every section (`/sections/presentation`, `/sections/resume`) and work (`/works/<name>`) has its own URL to share. Opening one directly loads the workspace with that page selected: the head script in `observablehq.config.js` sends a page opened on its own to `/?open=<path>`, and `src/components/workspace.js` then replaces that address with the page path. Picking a page in the workspace pushes its path to the browser history (back and forward work). Old `/#<slug>` links still open the right page.
 
-On screens below 1024px the stage fills the screen under a top bar; the about pane and the menu collapse behind its toggle and close when a page is picked. From 1024px the three panels are shown side by side.
+On screens below 768px the stage fills the screen under a top bar; the about pane and the menu collapse behind its toggle and close when a page is picked. From 768px the three panels are shown side by side.
 
 ## App version
 

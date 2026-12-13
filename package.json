@@ -9,6 +9,7 @@
     "build": "observable build",
     "dev": "observable preview",
     "deploy": "observable deploy",
+    "resume:pdf": "\"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome\" --headless --no-pdf-header-footer --print-to-pdf=src/files/hermes-carretero-resume.pdf scripts/resume-pdf/resume.html",
     "observable": "observable"
   },
   "dependencies": {
