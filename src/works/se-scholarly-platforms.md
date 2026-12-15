@@ -4,6 +4,7 @@ title: Scholarly Platforms
 <header class="p-6">
 
 2022 - 2026 | Working at [Siris Academic](https://www.sirisacademic.com/)
+#### Data visualization: Exploration
 # Scholarly Platforms
 ### Interactive platforms for research institutions and university networks
 
