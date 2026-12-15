@@ -32,11 +32,16 @@ export function related(path = location.pathname.replace(/(\.html|\/)$/, "")) {
     .slice(0, 2);
   if (!matches.length) return null;
 
-  const list = html`<div class="list-group list-group-flush border-0">${matches.map(({ work, disciplines }) => {
-    const link = html`<a class="list-group-item list-group-item-action py-5 px-0" href=${new URL(`.${work.path}`, root).href}>
-      <span class="d-block fs-lg">${work.name}</span>
+  const list = html`<div class="card-group">${matches.map(({ work, disciplines }) => {
+    const link = html`<div class="card rounded-0">
+      <div class="card-body">
+      <h4 class="card-title">${work.name}</h4>
       ${disciplines.length ? html`<span class="d-block fs-sm fw-normal mt-1">${disciplines.map((id) => catalog.disciplines[id]?.label ?? id).join(" · ")}</span>` : null}
-    </a>`;
+      </div>
+      <div class="card-footer">
+        <a class="card-link" href=${new URL(`.${work.path}`, root).href}>View project</a>
+      </div>
+    </div>`;
     link.addEventListener("click", (event) => {
       if (self === top || event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
       event.preventDefault();
@@ -45,7 +50,7 @@ export function related(path = location.pathname.replace(/(\.html|\/)$/, "")) {
     return link;
   })}</div>`;
 
-  return html`<section class="related-projects p-6" aria-labelledby="related-projects-title">
+  return html`<section class="related-projects p-6 border-top contains-inline" aria-labelledby="related-projects-title">
     <h3 id="related-projects-title">Related projects</h3>
     ${list}
   </section>`;

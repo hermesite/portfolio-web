@@ -51,7 +51,7 @@ export const catalog = {
     gis: { label: "GIS", color: "#616e1d" }
   },
   social: {
-    linkedin: { label: "LinkedIn", color: "#333", icon: "FaLinkedin", link: "https://www.linkedin.com/in/hermes-carretero-bb200621" },
-    github: { label: "GitHub", color: "#333", icon: "SiGithub", link: "https://github.com/hermesite" }
+    linkedin: { label: "LinkedIn", color: "#FFF", icon: "FaLinkedin", link: "https://www.linkedin.com/in/hermes-carretero-bb200621" },
+    github: { label: "GitHub", color: "#FFF", icon: "SiGithub", link: "https://github.com/hermesite" }
   }
 };
