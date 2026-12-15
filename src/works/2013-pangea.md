@@ -5,12 +5,12 @@ published: "2013-05-01T17:37:58"
 year: 2013
 ---
 
-<header class="p-6 bg-1">
+<header class="p-6">
 
-2013 - 2026 | Personal project
+2013 - 2026 | personal project
 
 # Pangea Low Cost
-### Maps that place destinations by flight price instead of by distance
+#### Flight Price based Mapa Mundi
 
 <div class="py-4">
 
@@ -21,42 +21,41 @@ display(stack({
 }));
 ```
 
+
 </div>
 
+*On a normal map, a city 2,000 km away always looks farther than a city 500 km away. Pangea redraws the map around your departure airport: a cheap flight pulls its destination closer, and an expensive flight pushes it away.*
+  
 </header>
 
-<div class="p-6 alert theme-primary rounded-0 border-0">
+<div class="p-6 bg-1">
 
-*On a normal map, a city 2,000 km away always looks farther than a city 500 km away. Pangea redraws the map around your departure airport: a cheap flight pulls its destination closer, and an expensive flight pushes it away.*
+##### Exploratory data tool
+### Maps that place destinations by flight price instead of by distance
+
+[Visit the project website](https://pangea.hermesite.net/) 
 
 </div>
 
 <div class="p-6 bg-1">
 
-##### Exploratory data tool
-### Flight Price based Mapa Mundi
-[Visit the project](https://pangea.hermesite.net/)
-
-</div>
-
-<div class="p-6 bg-3">
-
-```js
+  ```js
 import {gallery} from "../components/gallery.js";
 
 display(gallery([
   {src: FileAttachment("../images/2013-pangea/01-folding-map.png"), alt: "Map", caption: "Pangea Folding Maps", showCaption: true},
-  {src: FileAttachment("../images/2013-pangea/02-all-destinations.png"), alt: "Map", caption: "Album detail"},
-  {src: FileAttachment("../images/2013-pangea/03-one-destination.png"), alt: "Map", caption: "Another"},
+  {src: FileAttachment("../images/2013-pangea/02-all-destinations.png"), alt: "Map", caption: "Pangea Folding Maps", showCaption: true},
+  {src: FileAttachment("../images/2013-pangea/03-one-destination.png"), alt: "Map", caption: "Pangea Folding Maps", showCaption: true},
 ]));
 
 ```
 
 </div>
 
-<div class="p-6">
+<div class="p-6 bg-1">
 
-#### tech stack
+
+##### tech stack
 
 ```js
 display(stack({
@@ -65,9 +64,3 @@ display(stack({
 ```
 
 </div>
-
-```js
-import {related} from "../components/related.js";
-
-display(related());
-```

@@ -5,11 +5,11 @@ published: "2013-05-01T17:37:58"
 year: 2013
 ---
 
-<header class="p-6 bg-primary fg-white">
+<header class="p-6">
 
 2025
-## Puentes de l'Hospitalet del Llobregat
-### Las rutas de los puentes
+# Puentes de l'Hospitalet del Llobregat
+#### Las rutas de los puentes
 
 <div class="py-4">
 
@@ -23,27 +23,12 @@ display(stack({
 
 </div>
 
+*Las aceras y carreteras de l’Hospitalet del Llobregat se interrumpen en un total de 20 enclaves que sirven para atravesar las vías del tren.*
 
 </header>
 
-<div class="p-6 alert theme-primary rounded-0 border-0">
 
-*Las aceras y carreteras de l’Hospitalet del Llobregat se interrumpen en un total de 20 enclaves que sirven para atravesar las vías del tren.*
-
-</div>
-
-<div class="p-6">
-
-#### tech stack
-
-```js
-display(stack({
-  tools: ["html", "css", "javascript", "d3"], // TODO: review (PHP backend?)
-}));
-```
-</div>
-
-  <div class="p-6 bg-1">
+<div class="p-6 bg-1">
 
 ##### Maps
 ### LH Bridges
@@ -64,8 +49,15 @@ display(gallery([
 
 </div>
 
-```js
-import {related} from "../components/related.js";
 
-display(related());
+<div class="p-6 bg-1">
+
+#### tech stack
+
+```js
+display(stack({
+  tools: ["html", "css", "javascript", "d3"], // TODO: review (PHP backend?)
+}));
 ```
+</div>
+
