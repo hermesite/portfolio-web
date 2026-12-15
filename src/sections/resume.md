@@ -58,23 +58,6 @@ Web design and front-end development, including leading a small design team at C
 </div>
 
 
-<div class="alert rounded-0 border-0">
-
-<div class="p-4">
-
-## Academic
-
-Degree in Communication and Information Sciences (UPV/EHU, University of the Basque Country) and Postgraduate in Data Visualisation (Pompeu Fabra University, Barcelona).
-
-### Publications and others
-During my time at [SIRIS Academic](https://sirisacademic.com), I was involved in creating data visualisations and interactive applications to support scientific research:
-- [The global map of science according to EU funding](https://www.leidenmadtrics.nl/articles/the-global-map-of-science-according-to-eu-funding)
-- [Towards building a monitoring platform for a challenge-oriented smart specialisation with RIS3-MCAT](https://arxiv.org/pdf/2401.10900)
-
-</div>
-
-</div>
-
 <div class="alert theme-primary rounded-0 border-0">
 
 <div class="p-4">
