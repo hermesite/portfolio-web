@@ -1,12 +1,11 @@
 /* Image gallery (components/gallery.js). Images open at full size, with their caption, in the shared lightbox. */
 .gallery {
-    --gallery-column-width: 16rem;
     --gallery-gap: 1rem;
-    --gallery-thumb-max-height: 24rem;
+    --gallery-thumb-height: 20rem;
     outline: none;
 }
 
-/* Masonry: columns of the preferred width that wrap as the available width changes. */
+/* Masonry: thumbnails share a row height and take the width of their image, so rows wrap without empty gaps. */
 /* Observable wraps displayed content in a `.observablehq` div; let it fill flex parents so the masonry can use the full width. */
 .observablehq:has(> .gallery) {
     flex: 1 1 auto;
@@ -16,31 +15,39 @@
 .gallery-grid {
     /* Fill flex parents (shrink-to-fit would collapse the masonry to one column). */
     width: 100%;
-    column-width: var(--gallery-column-width);
-    column-gap: var(--gallery-gap);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: var(--gallery-gap);
 }
 
 .gallery-thumbnail {
-    break-inside: avoid;
-    margin-bottom: var(--gallery-gap);
+    width: fit-content;
+    max-width: 100%;
 }
 
 .gallery-thumbnail .image-lightbox-trigger,
 .gallery-thumbnail img {
     display: block;
-    width: 100%;
+}
+
+.gallery-thumbnail .image-lightbox-trigger {
+    width: auto;
 }
 
 .gallery-thumbnail-caption {
     padding: 0.5rem 0 0;
     font-size: 0.875rem;
     line-height: 1.3;
+    width: 0;
+    min-width: 100%;
 }
 
-/* Images keep their own proportions, so each thumbnail shows its image in full. */
+/* Images keep their own proportions, so each thumbnail shows its image in full. The caption wraps within the image width. */
 .gallery-thumbnail img {
-    height: auto;
-    max-height: var(--gallery-thumb-max-height);
+    height: var(--gallery-thumb-height);
+    width: auto;
+    max-width: 100%;
     object-fit: contain;
 }
 

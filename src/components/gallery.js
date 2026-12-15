@@ -36,7 +36,7 @@ export function gallery(slides) {
   };
 
   return html`<div class="gallery gallery-grid">${slides.map(
-    (slide) => slide.href ? thumbnail(slide) : html`<figure class="gallery-thumbnail m-0 border" data-caption=${slide.caption ?? ""}>
+    (slide) => slide.href ? thumbnail(slide) : html`<figure class="gallery-thumbnail m-0" data-caption=${slide.caption ?? ""}>
       <img src=${slide.src} alt=${slide.alt ?? slide.caption ?? ""} loading="lazy" />
       ${slide.showCaption && slide.caption ? html`<figcaption class="gallery-thumbnail-caption">${slide.caption}</figcaption>` : ""}
     </figure>`
